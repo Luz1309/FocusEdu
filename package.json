@@ -1,0 +1,23 @@
+{
+  "name": "focusedu",
+  "version": "0.0.0",
+  "private": true,
+  "description": "FocusEdu: plataforma SaaS de organización y concentración para estudiantes de preparatoria en México",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "apps/backend"
+  ],
+  "scripts": {
+    "build": "npm run build -w apps/backend",
+    "lint": "npm run lint -w apps/backend",
+    "typecheck": "npm run typecheck -w apps/backend",
+    "test": "npm run test -w apps/backend",
+    "test:integration": "npm run test:integration -w apps/backend",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
